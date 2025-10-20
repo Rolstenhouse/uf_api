@@ -203,61 +203,68 @@ To be explored
 Location and metadata about places on campus that may be useful for creating a map app.
 
 ### Base URL
-```https://campusmap.ufl.edu/library/cmapjson/[resource]```
+```https://campusmap.ufl.edu/assets/[resource]```
 
-For example, to get the JSON array of all bus stops: https://campusmap.ufl.edu/library/cmapjson/bus_stops.json
+For example, to get the JSON array of all bus stops: https://campusmap.ufl.edu/assets/bus_stops.json
 
 #### Resource Values
-- Buildings (No LAT/LON values): `geo_buildings.json`
-- Buildings (Contains LAT/LON values): `search.json`
+- Buildings (Contains LAT/LON values): `boundaries.json`
 ----
-- Sports Fields: `sport_fields.json`
-- Urban Parks: `urban_parks.json`
-- Natural Areas: `natural_areas.json`
-- Construction: `construction.json`
+- Recreation and Fitness: `rec_fitness.json`
+- Trails: `trails.json`
+- Construction Closures: `closure_areas.json`
 ----
-- Accessible Entrances: `ada_entrance.json`
-- Other Entrances: `other_entrances.json`
+- Accessible Entrances: `ada_entrances.json`
 - ADA Parking: `ada_parking.json`
-- ADA Routes: `ada_paths.json`
+- ADA Routes: `ada_routes.json`
 - Bus Stops: `bus_stops.json`
 ----
-- SNAP Locaions: `snap.json`
-- AEDs: `aed.json`
-- Blue Phones: `blp.json`
-- Outdoor Speakers: `spkrs.json`
+- SNAP Locaions: `snap_stops.json`
+- AEDs: `aeds.json`
+- Blue Phones: `blue_phones.json`
+- Outdoor Speakers: `emergency_speakers.json`
 ----
-- Walk-up Computers: `computerlabs.json`
+- Walk-up Computers: `computer_labs.json`
 - Walk-up Printers: `printers.json`
-- Videoconferencing: `video.json`
-- Wireless Coverage: `wireless.json`
+- Wireless Coverage: `waps.json`
 ----
-- Dining: `dining.json`
+- Dining: `campus_dining.json`
 ----
 - Historic District: `historic_district.json`
-- Registered Locations: `historic_register.json`
+- Registered Locations: `historical_register.json`
 ----
-- Housing: `housing.json`
+- Housing Administration: `housing_admin.json`
+- Housing (Apartment): `housing_apartment.json`
+- Housing (Greek): `housing_greek.json`
+- Housing (Suite): `housing_suite.json`
+- Housing (Traditional): `housing_traditional.json`
 ----
-- Libraries: `library.json`
-- Study Rooms: `study.json`
-- Open Study Areas: `study_open.json`
+- Libraries: `libraries.json`
 ----
-- Decal Parking: `parking_lots.json`
 - ADA Parking: `ada_parking.json`
-- Carpool Parking: `carpool.json`
-- Metered Parking: `meters.json`
-- Scooter/Motorcycle Zone: `scooters.json`
-- Zip Cars: `zip_car.json`
+- Carpool Parking: `carpool_parking.json`
+- Metered Parking: `metered_parking.json`
+- Scooter/Motorcycle Zone: `scooter.json`
+- Zip Cars: `zip_cars.json`
 - EV Charging: `ev_charging.json`
 ----
-- Places of Interest: `poi.json`
+- Health & Wellness Services: `health_wellness.json`
+- Lactation Rooms: `lactation_rooms.json`
+- Recreation & Fitness: `rec_fitness.json`
 ----
-- Health & Wellness Services: `health.json`
-- Lactation Rooms: `lactation.json`
-- Recreation & Fitness: `recfit.json`
-----
-- Student Services: `student.json`
+- UF Bookstore & Welcome Center: `ss_bookstore.json`
+- Reitz Student Union: `ss_reitz.json`
+- The Hub: `ss_hub.json`
+- TAPS Transportation and Parking Services: `ss_taps.json`
+- Collegiate Veterans Success Center: `ss_vet.json`
+- Dean of Students Office: `ss_dso.json`
+- Disability Resource Center: `ss_disability.json`
+- Counseling and Wellness Center: `ss_cwc.json`
+- Housing Administration: `ss_housing.json`
+- University Police Department: `ss_ufpd.json`
+- Student Health Care Center: `ss_shcc.json`
+- Office of the Registrar: `ss_registrar.json`
+- Field and Fork Pantry: `ss_field_fork.json`
 
 #### Linking to the Map
 You can link directly to a building or other point of reference by following the example URL: `http://campusmap.ufl.edu/#/index/0001/17`
